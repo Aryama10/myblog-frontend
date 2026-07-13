@@ -1,0 +1,19 @@
+body{
+    background:#f8f9fa;
+}
+
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+}
+
+.card img{
+    border-radius:8px 8px 0 0;
+}
+
+footer{
+    margin-top:60px;
+}
